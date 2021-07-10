@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f9f6f0;
+  padding: 24px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.tile {
+  flex: 1 1 200px;
+  height: 130px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #2b2a27;
+}
