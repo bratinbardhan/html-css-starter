@@ -8,12 +8,13 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  max-width: 760px;
+  max-width: 780px;
 }
 
 .tile {
-  flex: 1 1 200px;
-  height: 130px;
+  flex: 1 1 210px;
+  height: 120px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 8px;
   display: flex;
   align-items: center;
