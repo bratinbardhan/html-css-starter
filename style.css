@@ -1,5 +1,6 @@
 body {
   margin: 0;
+  padding: 16px;
   font-family: system-ui, Arial, sans-serif;
   background-color: #f7f4ee;
   color: #22211e;
@@ -8,18 +9,14 @@ body {
 
 .container {
   max-width: 720px;
-  margin: 40px auto;
+  margin: 24px auto;
   padding: 24px;
   background: #ffffff;
   border: 1px solid #e3ddd0;
   border-radius: 8px;
 }
 
-a {
-  color: #2c6e49;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
+a { color: #2c6e49; text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
