@@ -1,3 +1,7 @@
 # html-css-starter
 
-Basic HTML and CSS pages while learning web basics.
+Early HTML and CSS practice pages:
+- `cards/profile.html` - simple profile card
+- `gallery/index.html` - flexbox color tiles
+- `form/contact.html` - styled contact form
+- `article/index.html` - clean reading typography
